@@ -1,0 +1,812 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="30" passed="30" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-02T16:16:34 IST" name="Suite" finished-at="2026-05-02T16:23:35 IST" duration-ms="420976">
+    <groups>
+      <group name="Master">
+        <method signature="TC_001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@332796d3]" name="verify_account_registration" class="testCases.TC_001_AccountRegistrationTest"/>
+        <method signature="TC_002_LoginTest.verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@1e097d59]" name="verify_account_login" class="testCases.TC_002_LoginTest"/>
+        <method signature="TC_003_LoginTestDataDriven.verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" name="verify_account_logindd" class="testCases.TC_003_LoginTestDataDriven"/>
+        <method signature="TC_001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@539d019]" name="verify_account_registration" class="testCases.TC_001_AccountRegistrationTest"/>
+        <method signature="TC_002_LoginTest.verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@39a2bb97]" name="verify_account_login" class="testCases.TC_002_LoginTest"/>
+        <method signature="TC_003_LoginTestDataDriven.verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" name="verify_account_logindd" class="testCases.TC_003_LoginTestDataDriven"/>
+        <method signature="TC_001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@4331d187]" name="verify_account_registration" class="testCases.TC_001_AccountRegistrationTest"/>
+        <method signature="TC_002_LoginTest.verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@6f63b475]" name="verify_account_login" class="testCases.TC_002_LoginTest"/>
+        <method signature="TC_003_LoginTestDataDriven.verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" name="verify_account_logindd" class="testCases.TC_003_LoginTestDataDriven"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC_002_LoginTest.verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@1e097d59]" name="verify_account_login" class="testCases.TC_002_LoginTest"/>
+        <method signature="TC_002_LoginTest.verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@39a2bb97]" name="verify_account_login" class="testCases.TC_002_LoginTest"/>
+        <method signature="TC_002_LoginTest.verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@6f63b475]" name="verify_account_login" class="testCases.TC_002_LoginTest"/>
+      </group> <!-- Sanity -->
+      <group name="DataDriven">
+        <method signature="TC_003_LoginTestDataDriven.verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" name="verify_account_logindd" class="testCases.TC_003_LoginTestDataDriven"/>
+        <method signature="TC_003_LoginTestDataDriven.verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" name="verify_account_logindd" class="testCases.TC_003_LoginTestDataDriven"/>
+        <method signature="TC_003_LoginTestDataDriven.verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" name="verify_account_logindd" class="testCases.TC_003_LoginTestDataDriven"/>
+      </group> <!-- DataDriven -->
+      <group name="Regression">
+        <method signature="TC_001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@332796d3]" name="verify_account_registration" class="testCases.TC_001_AccountRegistrationTest"/>
+        <method signature="TC_001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@539d019]" name="verify_account_registration" class="testCases.TC_001_AccountRegistrationTest"/>
+        <method signature="TC_001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@4331d187]" name="verify_account_registration" class="testCases.TC_001_AccountRegistrationTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-05-02T16:16:34 IST" name="Test1" finished-at="2026-05-02T16:18:44 IST" duration-ms="130366">
+      <class name="testCases.TC_001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_AccountRegistrationTest@332796d3]" started-at="2026-05-02T16:16:34 IST" name="setup" finished-at="2026-05-02T16:16:38 IST" duration-ms="3708" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@332796d3]" started-at="2026-05-02T16:16:38 IST" name="verify_account_registration" finished-at="2026-05-02T16:16:43 IST" duration-ms="5222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@332796d3]" started-at="2026-05-02T16:16:43 IST" name="tearDown" finished-at="2026-05-02T16:16:43 IST" duration-ms="98" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_001_AccountRegistrationTest -->
+      <class name="testCases.TC_002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginTest@1e097d59]" started-at="2026-05-02T16:16:43 IST" name="setup" finished-at="2026-05-02T16:16:45 IST" duration-ms="1906" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@1e097d59]" started-at="2026-05-02T16:16:45 IST" name="verify_account_login" finished-at="2026-05-02T16:16:48 IST" duration-ms="2407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_LoginTest@1e097d59]" started-at="2026-05-02T16:16:48 IST" name="tearDown" finished-at="2026-05-02T16:16:48 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002_LoginTest -->
+      <class name="testCases.TC_003_LoginTestDataDriven">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:16:48 IST" name="setup" finished-at="2026-05-02T16:16:49 IST" duration-ms="1549" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:16:51 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:16:55 IST" duration-ms="3824" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LogIn to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:16:55 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:17:13 IST" duration-ms="18133" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[asaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:17:13 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:17:30 IST" duration-ms="17130" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sdvdfsvasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:17:30 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:17:48 IST" duration-ms="18454" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:17:48 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:17:52 IST" duration-ms="3623" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LogIn to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:17:52 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:18:09 IST" duration-ms="17339" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[asaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:18:09 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:18:27 IST" duration-ms="17396" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sdvdfsvasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:18:27 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:18:44 IST" duration-ms="17323" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_LoginTestDataDriven@673be18f]" started-at="2026-05-02T16:18:44 IST" name="tearDown" finished-at="2026-05-02T16:18:44 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_003_LoginTestDataDriven -->
+    </test> <!-- Test1 -->
+    <test started-at="2026-05-02T16:18:45 IST" name="Test2" finished-at="2026-05-02T16:21:13 IST" duration-ms="147908">
+      <class name="testCases.TC_001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_AccountRegistrationTest@539d019]" started-at="2026-05-02T16:18:45 IST" name="setup" finished-at="2026-05-02T16:18:59 IST" duration-ms="14149" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@539d019]" started-at="2026-05-02T16:18:59 IST" name="verify_account_registration" finished-at="2026-05-02T16:19:05 IST" duration-ms="6236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@539d019]" started-at="2026-05-02T16:19:05 IST" name="tearDown" finished-at="2026-05-02T16:19:06 IST" duration-ms="1003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_001_AccountRegistrationTest -->
+      <class name="testCases.TC_002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginTest@39a2bb97]" started-at="2026-05-02T16:19:06 IST" name="setup" finished-at="2026-05-02T16:19:10 IST" duration-ms="4159" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@39a2bb97]" started-at="2026-05-02T16:19:10 IST" name="verify_account_login" finished-at="2026-05-02T16:19:14 IST" duration-ms="3165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_LoginTest@39a2bb97]" started-at="2026-05-02T16:19:14 IST" name="tearDown" finished-at="2026-05-02T16:19:15 IST" duration-ms="1034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002_LoginTest -->
+      <class name="testCases.TC_003_LoginTestDataDriven">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:19:15 IST" name="setup" finished-at="2026-05-02T16:19:19 IST" duration-ms="4132" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:19:19 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:19:22 IST" duration-ms="2971" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LogIn to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:19:22 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:19:39 IST" duration-ms="16428" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[asaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:19:39 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:19:56 IST" duration-ms="16881" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sdvdfsvasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:19:56 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:20:13 IST" duration-ms="16951" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:20:13 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:20:18 IST" duration-ms="5386" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LogIn to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:20:18 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:20:37 IST" duration-ms="19093" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[asaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:20:37 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:20:55 IST" duration-ms="17526" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sdvdfsvasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:20:55 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:21:12 IST" duration-ms="17258" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_LoginTestDataDriven@3ad2e17]" started-at="2026-05-02T16:21:12 IST" name="tearDown" finished-at="2026-05-02T16:21:13 IST" duration-ms="957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_003_LoginTestDataDriven -->
+    </test> <!-- Test2 -->
+    <test started-at="2026-05-02T16:21:13 IST" name="Test3" finished-at="2026-05-02T16:23:35 IST" duration-ms="141915">
+      <class name="testCases.TC_001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_AccountRegistrationTest@4331d187]" started-at="2026-05-02T16:21:13 IST" name="setup" finished-at="2026-05-02T16:21:23 IST" duration-ms="9872" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@4331d187]" started-at="2026-05-02T16:21:23 IST" name="verify_account_registration" finished-at="2026-05-02T16:21:28 IST" duration-ms="5479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@4331d187]" started-at="2026-05-02T16:21:28 IST" name="tearDown" finished-at="2026-05-02T16:21:28 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_001_AccountRegistrationTest -->
+      <class name="testCases.TC_002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_LoginTest@6f63b475]" started-at="2026-05-02T16:21:28 IST" name="setup" finished-at="2026-05-02T16:21:31 IST" duration-ms="2311" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_login()[pri:0, instance:testCases.TC_002_LoginTest@6f63b475]" started-at="2026-05-02T16:21:31 IST" name="verify_account_login" finished-at="2026-05-02T16:21:34 IST" duration-ms="2842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_LoginTest@6f63b475]" started-at="2026-05-02T16:21:34 IST" name="tearDown" finished-at="2026-05-02T16:21:34 IST" duration-ms="94" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002_LoginTest -->
+      <class name="testCases.TC_003_LoginTestDataDriven">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:21:34 IST" name="setup" finished-at="2026-05-02T16:21:36 IST" duration-ms="2041" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[https://tutorialsninja.com/demo/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:21:36 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:21:41 IST" duration-ms="4980" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LogIn to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:21:41 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:22:00 IST" duration-ms="18491" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[asaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:22:00 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:22:18 IST" duration-ms="18501" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sdvdfsvasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:22:18 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:22:36 IST" duration-ms="17953" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:22:36 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:22:39 IST" duration-ms="3397" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LogIn to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:22:39 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:22:58 IST" duration-ms="18321" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[asaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:22:58 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:23:16 IST" duration-ms="18458" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sdvdfsvasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[harsha]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method signature="verify_account_logindd(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:23:16 IST" name="verify_account_logindd" data-provider="LoginData" finished-at="2026-05-02T16:23:35 IST" duration-ms="18331" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriharshasaikamesh@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kamesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Not Login to the System]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_logindd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_LoginTestDataDriven@554e218]" started-at="2026-05-02T16:23:35 IST" name="tearDown" finished-at="2026-05-02T16:23:35 IST" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_003_LoginTestDataDriven -->
+    </test> <!-- Test3 -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -97,3 +97,6 @@
 16:23:18.276 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
 16:23:20.047 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
 16:23:35.111 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
+16:43:44.714 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\master.xml"
+16:43:45.488 [main] INFO  testCases.TC_001_AccountRegistrationTest - Running tests on SELENIUM GRID
+16:43:45.501 [main] INFO  testCases.TC_001_AccountRegistrationTest - Linux

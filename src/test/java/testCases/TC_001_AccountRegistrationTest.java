@@ -1,6 +1,7 @@
 package testCases;
 import static org.testng.Assert.fail;
 
+import java.io.IOException;
 import java.time.Duration;
 
 import org.apache.commons.lang3.RandomStringUtils;
@@ -10,6 +11,9 @@ import org.testng.Assert;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
+
+import com.aventstack.extentreports.ExtentTest;
+
 import org.apache.commons.text.RandomStringGenerator;
 import pageObjects.BasePage;
 import pageObjects.HomePage;
@@ -18,12 +22,14 @@ import testBase.BaseTestClass;
 
 
 
-public class TC_001_AccountRegistrationTest extends BaseTestClass {
+
+public class TC_001_AccountRegistrationTest extends BaseTestClass  {
 
 
 	@Test(groups={"Regression","Master"})
-	public  void verify_account_registration()
+	public  void verify_account_registration()  throws IOException
 	{
+		
 		logger.info("******** Starting the test case: TC_001_AccountRegistrationTest extends BaseTestClass  ********");
 		HomePage hp = new HomePage(driver);
 		hp.validateHomePage();
@@ -31,9 +37,13 @@ public class TC_001_AccountRegistrationTest extends BaseTestClass {
 		logger.info("Page title is "+driver.getTitle());
 		hp.clickMyAccount();
 		logger.info("******** Clicked on My Account  ********");
+		
+		
+		String T001 = captureScreen("HomePage_Landed");
+		
 		hp.clickRegLink();
 		logger.info("******** Clicked on Registration Link  ********");
-		
+		String T002 = captureScreen("RegistrationPage_Landed");
 		try
 		{	
 		
@@ -52,13 +62,16 @@ public class TC_001_AccountRegistrationTest extends BaseTestClass {
 		logger.info("******** Entered Confirm Password  ********");
 		regpage.CheckBoxAgree();
 		logger.info("******** Selected the Check box  ********");
+		
+		String T003 = captureScreen("Details Entered in Registration Page");
 		regpage.ContinueButton();
 		logger.info("******** Clicked on Continue Button  ********");
 		
-	
+		String T004 = captureScreen("Account Creation Result");
 		String cnfm = regpage.validatecreation();
 		if (cnfm.equals("Your Account Has Been Created!"))
 		{
+			
 			Assert.assertTrue(true);
 		}
 		else

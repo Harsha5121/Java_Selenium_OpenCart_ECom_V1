@@ -1,8 +1,12 @@
 package pageObjects;
 
+import java.time.Duration;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 	
 	public class MyAccountPage extends BasePage {
@@ -24,27 +28,31 @@ import org.openqa.selenium.support.FindBy;
 
 //actions
 
-	
-	public boolean IsMyAccountVisisble()
-		{		
-		
-		try
+		private WebDriverWait getWait() 
 		{
+		    return new WebDriverWait(driver, Duration.ofSeconds(10));
+		}
+		
+	public boolean isMyAccountVisisble()
+		{		
+		getWait().until(ExpectedConditions.visibilityOf(txt_myAccount));
 		return (txt_myAccount.isDisplayed());
 		}
 		
-		catch (Exception e)
-		{
-			return false;
-		}
 	
+	public String loginMessage()
+		{		
+		getWait().until(ExpectedConditions.visibilityOf(txt_myAccount));
+		return (txt_myAccount.getText());
 		}
-	
 	
 	public void ClickLogout()
 	
+	
 		{
 		try {
+		getWait().until(ExpectedConditions.visibilityOf(btn_logoutbutton));
+		getWait().until(ExpectedConditions.elementToBeClickable(btn_logoutbutton));
 		btn_logoutbutton.click();
 		}
 		

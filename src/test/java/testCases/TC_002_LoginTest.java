@@ -33,17 +33,17 @@ public class TC_002_LoginTest extends BaseTestClass {
 		
 		LoginPage lp = new LoginPage(driver);
 		
-		lp.EnterUserName(p.getProperty("email"));
+		lp.enterUserName(p.getProperty("email"));
 		logger.info("******** Entered Username  ********");
 		
-		lp.EnterPassword(p.getProperty("password"));
+		lp.enterPassword(p.getProperty("password"));
 		logger.info("******** Entered Password  ********");
-		lp.Click_Loginbutton();
+		lp.clickLoginButton();
 		logger.info("******** Clicked on Login Button  ********");
 		
 		MyAccountPage mca = new MyAccountPage(driver);
 		
-		boolean logincheck = mca.IsMyAccountVisisble();
+		boolean logincheck = mca.isMyAccountVisisble();
 		Assert.assertTrue(logincheck);
 	//	}
 		

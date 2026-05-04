@@ -1,102 +1,102 @@
-16:21:36.509 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.525 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.525 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.542 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.544 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.545 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.563 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.564 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.565 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.587 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.588 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.589 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.607 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.607 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.609 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.622 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.623 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.623 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.635 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.635 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.636 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.646 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.647 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.648 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.666 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-16:21:36.667 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-16:21:36.668 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-16:21:36.677 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:21:36.751 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:21:36.774 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Your Store
-16:21:36.947 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:21:37.432 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:21:37.717 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:21:37.924 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:21:40.265 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:21:41.656 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:21:41.658 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:21:41.733 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:21:41.760 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Account Logout
-16:21:41.949 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:21:42.539 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:21:42.788 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:21:43.020 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:21:45.093 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:22:00.147 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:22:00.149 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:22:00.208 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:22:00.230 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Account Login
-16:22:00.403 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:22:00.953 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:22:01.197 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:22:01.410 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:22:03.582 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:22:18.648 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:22:18.650 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:22:18.709 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:22:18.730 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Account Login
-16:22:18.876 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:22:19.346 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:22:19.566 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:22:19.749 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:22:21.573 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:22:36.602 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:22:36.603 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:22:36.661 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:22:36.678 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Account Login
-16:22:36.824 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:22:37.279 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:22:37.544 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:22:37.753 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:22:39.484 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:22:39.999 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:22:40.000 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:22:40.058 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:22:40.077 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Account Logout
-16:22:40.215 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:22:40.668 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:22:40.881 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:22:41.063 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:22:43.275 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:22:58.319 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:22:58.321 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:22:58.414 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:22:58.449 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Account Login
-16:22:58.672 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:22:59.133 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:22:59.409 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:22:59.629 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:23:01.729 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:23:16.779 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:23:16.780 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Starting the test case: TC_003_LoginTestDataDriven  ********
-16:23:16.845 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Landed to HomePage  ********
-16:23:16.875 [main] INFO  testCases.TC_003_LoginTestDataDriven - Page title is Account Login
-16:23:17.082 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on My Account  ********
-16:23:17.495 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Link  ********
-16:23:17.844 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Username  ********
-16:23:18.276 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Entered Password  ********
-16:23:20.047 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Clicked on Login Button  ********
-16:23:35.111 [main] INFO  testCases.TC_003_LoginTestDataDriven - ******** Executed the test case: TC_003_LoginTestDataDriven  ********
-16:43:44.714 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\master.xml"
-16:43:45.488 [main] INFO  testCases.TC_001_AccountRegistrationTest - Running tests on SELENIUM GRID
-16:43:45.501 [main] INFO  testCases.TC_001_AccountRegistrationTest - Linux
+16:59:03.955 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml"
+16:59:04.776 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml
+
+16:59:05.495 [main] INFO  testCases.TC_LOG_004 - Running tests on Local Machine
+16:59:13.040 [main] INFO  testCases.TC_LOG_004 - Execution Environment: Local
+16:59:13.040 [main] INFO  testCases.TC_LOG_004 - OS: Windows
+16:59:13.041 [main] INFO  testCases.TC_LOG_004 - Browser: chrome
+16:59:13.041 [main] INFO  testCases.TC_LOG_004 - URL: https://tutorialsninja.com/demo/
+16:59:13.041 [main] INFO  testCases.TC_LOG_004 - Application launched successfully
+16:59:13.100 [main] INFO  testCases.TC_LOG_004 - ******** TC_LOG_004_Forgot_Password_Valid_User   ********
+16:59:14.183 [main] INFO  testCases.TC_LOG_004 - ******** Landed to HomePage  ********
+16:59:14.196 [main] INFO  testCases.TC_LOG_004 - Page title is Your Store
+16:59:14.533 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on My Account  ********
+16:59:15.066 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Login Link  ********
+16:59:15.911 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Forgot Password Password Link********
+16:59:16.456 [main] INFO  testCases.TC_LOG_004 - ******** Entered the user email address for resetting the Password ********
+16:59:20.411 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Continue Button for resetting the Password ********
+16:59:20.639 [main] INFO  testCases.TC_LOG_004 - Message Displayed: An email with a confirmation link has been sent your email address.
+16:59:20.640 [main] INFO  testCases.TC_LOG_004 - ******** Executed the test case: TS_LOG_003_LoginTest_with_non_existing_user  ********
+17:03:31.037 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml"
+17:03:31.612 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml
+
+17:03:32.281 [main] INFO  testCases.TC_LOG_004 - Running tests on Local Machine
+17:03:38.357 [main] INFO  testCases.TC_LOG_004 - Execution Environment: Local
+17:03:38.357 [main] INFO  testCases.TC_LOG_004 - OS: Windows
+17:03:38.357 [main] INFO  testCases.TC_LOG_004 - Browser: chrome
+17:03:38.357 [main] INFO  testCases.TC_LOG_004 - URL: https://tutorialsninja.com/demo/
+17:03:38.358 [main] INFO  testCases.TC_LOG_004 - Application launched successfully
+17:03:38.421 [main] INFO  testCases.TC_LOG_004 - ******** TC_LOG_004_Forgot_Password_Valid_User   ********
+17:03:39.283 [main] INFO  testCases.TC_LOG_004 - ******** Landed to HomePage  ********
+17:03:39.296 [main] INFO  testCases.TC_LOG_004 - Page title is Your Store
+17:03:39.687 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on My Account  ********
+17:03:40.177 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Login Link  ********
+17:03:40.935 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Forgot Password Password Link********
+17:03:41.622 [main] INFO  testCases.TC_LOG_004 - ******** Entered the user email address for resetting the Password ********
+17:03:44.468 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Continue Button for resetting the Password ********
+17:03:44.777 [main] INFO  testCases.TC_LOG_004 - Message Displayed: An email with a confirmation link has been sent your email address.
+17:03:44.777 [main] INFO  testCases.TC_LOG_004 - ******** Executed the test case: TS_LOG_003_LoginTest_with_non_existing_user  ********
+17:06:06.476 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml"
+17:06:07.049 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml
+
+17:06:07.737 [main] INFO  testCases.TC_LOG_004 - Running tests on Local Machine
+17:06:13.456 [main] INFO  testCases.TC_LOG_004 - Execution Environment: Local
+17:06:13.457 [main] INFO  testCases.TC_LOG_004 - OS: Windows
+17:06:13.457 [main] INFO  testCases.TC_LOG_004 - Browser: chrome
+17:06:13.457 [main] INFO  testCases.TC_LOG_004 - URL: https://tutorialsninja.com/demo/
+17:06:13.457 [main] INFO  testCases.TC_LOG_004 - Application launched successfully
+17:06:13.527 [main] INFO  testCases.TC_LOG_004 - ******** TC_LOG_004_Forgot_Password_Valid_User   ********
+17:06:14.655 [main] INFO  testCases.TC_LOG_004 - ******** Landed to HomePage  ********
+17:06:14.669 [main] INFO  testCases.TC_LOG_004 - Page title is Your Store
+17:06:15.098 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on My Account  ********
+17:06:15.804 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Login Link  ********
+17:06:16.934 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Forgot Password Password Link********
+17:06:17.563 [main] INFO  testCases.TC_LOG_004 - ******** Entered the user email address for resetting the Password ********
+17:06:24.246 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Continue Button for resetting the Password ********
+17:06:24.586 [main] INFO  testCases.TC_LOG_004 - Message Displayed: An email with a confirmation link has been sent your email address.
+17:06:24.587 [main] INFO  testCases.TC_LOG_004 - ******** Executed the test case: TS_LOG_003_LoginTest_with_non_existing_user  ********
+17:08:00.773 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml"
+17:08:01.317 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml
+
+17:08:01.969 [main] INFO  testCases.TC_LOG_004 - Running tests on Local Machine
+17:08:07.751 [main] INFO  testCases.TC_LOG_004 - Execution Environment: Local
+17:08:07.752 [main] INFO  testCases.TC_LOG_004 - OS: Windows
+17:08:07.753 [main] INFO  testCases.TC_LOG_004 - Browser: chrome
+17:08:07.753 [main] INFO  testCases.TC_LOG_004 - URL: https://tutorialsninja.com/demo/
+17:08:07.753 [main] INFO  testCases.TC_LOG_004 - Application launched successfully
+17:08:07.827 [main] INFO  testCases.TC_LOG_004 - ******** TC_LOG_004_Forgot_Password_Valid_User   ********
+17:08:08.805 [main] INFO  testCases.TC_LOG_004 - ******** Landed to HomePage  ********
+17:08:08.819 [main] INFO  testCases.TC_LOG_004 - Page title is Your Store
+17:08:09.207 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on My Account  ********
+17:08:09.785 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Login Link  ********
+17:08:10.472 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Forgot Password Password Link********
+17:08:11.019 [main] INFO  testCases.TC_LOG_004 - ******** Entered the user email address for resetting the Password ********
+17:08:14.155 [main] INFO  testCases.TC_LOG_004 - ******** Clicked on Continue Button for resetting the Password ********
+17:08:14.601 [main] INFO  testCases.TC_LOG_004 - Message Displayed: An email with a confirmation link has been sent your email address.
+17:08:14.602 [main] INFO  testCases.TC_LOG_004 - ******** Executed the test case: TS_LOG_003_LoginTest_with_non_existing_user  ********
+17:45:10.550 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml"
+17:45:10.945 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Harsha\eclipse-workspace\OpenCart_ECom_V1\testing.xml
+
+17:45:11.360 [main] INFO  testCases.TC_LOG_005 - Running tests on Local Machine
+17:45:16.662 [main] INFO  testCases.TC_LOG_005 - Execution Environment: Local
+17:45:16.662 [main] INFO  testCases.TC_LOG_005 - OS: Windows
+17:45:16.662 [main] INFO  testCases.TC_LOG_005 - Browser: chrome
+17:45:16.662 [main] INFO  testCases.TC_LOG_005 - URL: https://tutorialsninja.com/demo/
+17:45:16.662 [main] INFO  testCases.TC_LOG_005 - Application launched successfully
+17:45:16.728 [main] INFO  testCases.TC_LOG_005 - ******** Starting the test case: TC_LOG_005_LogOut   ********
+17:45:17.482 [main] INFO  testCases.TC_LOG_005 - ******** Landed to HomePage  ********
+17:45:17.492 [main] INFO  testCases.TC_LOG_005 - Page title is Your Store
+17:45:17.689 [main] INFO  testCases.TC_LOG_005 - ******** Clicked on My Account  ********
+17:45:18.081 [main] INFO  testCases.TC_LOG_005 - ******** Clicked on Login Link  ********
+17:45:18.437 [main] INFO  testCases.TC_LOG_005 - ******** Entered Username  ********
+17:45:18.525 [main] INFO  testCases.TC_LOG_005 - ******** Entered Password  ********
+17:45:20.389 [main] INFO  testCases.TC_LOG_005 - ******** Clicked on Login Button  ********
+17:45:21.059 [main] INFO  testCases.TC_LOG_005 - ******** Clicked on Logout Link  ********
+17:45:21.550 [main] INFO  testCases.TC_LOG_005 - ******** Clicked on Continue Button for Logout  ********
+17:45:21.871 [main] INFO  testCases.TC_LOG_005 - ******** Clicked on My Account  ********
+17:45:22.055 [main] INFO  testCases.TC_LOG_005 - ******** Executed the test case: TC_LOG_005_LogOut  ********

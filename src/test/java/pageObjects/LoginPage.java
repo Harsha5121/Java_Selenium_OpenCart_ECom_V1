@@ -1,8 +1,12 @@
 package pageObjects;
 
+import java.time.Duration;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 
 
@@ -11,6 +15,7 @@ import org.testng.Assert;
 	public class LoginPage extends BasePage {
 
 
+		
 
 
 
@@ -32,50 +37,90 @@ import org.testng.Assert;
 
 @FindBy(xpath="//div[@class='alert alert-danger alert-dismissible']")  WebElement txt_loginfailwarning;
 		
+
+@FindBy(xpath="//div[@class='alert alert-success alert-dismissible']")  WebElement txt_forgotpasswordresetinfo;
 		
-		
-		
+@FindBy(xpath="//div[@class='form-group']//a[normalize-space()='Forgotten Password']")  WebElement link_forgotpasswordlink;
+
+
+
+
 		//actions
+
+private WebDriverWait getWait() 
+{
+    return new WebDriverWait(driver, Duration.ofSeconds(10));
+}
 		
 
-public void EnterUserName(String loginusername)
+public void enterUserName(String loginusername)
 
 	{
-	txt_input_loginusername.isDisplayed();
+	getWait().until(ExpectedConditions.visibilityOf(txt_input_loginusername));
 	txt_input_loginusername.sendKeys(loginusername);
 	}
 	    
-public void EnterPassword(String loginpassword)
+public void enterPassword(String loginpassword)
 
 	{
-	txt_input_loginpassword.isDisplayed();
+	getWait().until(ExpectedConditions.visibilityOf(txt_input_loginpassword));
+
 	txt_input_loginpassword.sendKeys(loginpassword);
 	}	    
 	    
-public void Click_Loginbutton()
+public void clickLoginButton()
 	
 	{
-	btn_loginbutton.isDisplayed();
+	getWait().until(ExpectedConditions.elementToBeClickable(btn_loginbutton));
+	getWait().until(ExpectedConditions.visibilityOf(btn_loginbutton));
+
 	btn_loginbutton.click();
 	}	 
 
 
-public void IsWarningVisible()
+public boolean isWarningVisible()
 
 	{
-	boolean warn_check = txt_loginfailwarning.isDisplayed();	
-	if	(warn_check=true)
-	{
-		System.out.println("Login Failed with given creds");
+		getWait().until(ExpectedConditions.visibilityOf(txt_loginfailwarning));
+		return (txt_loginfailwarning.isDisplayed());
 	}
+
+
+public String invalidLoginErrorWarning()
 	
-	else 
 	{
-		System.out.println("Login Passed with given creds");
-	}
+	getWait().until(ExpectedConditions.visibilityOf(txt_loginfailwarning));
+	return (txt_loginfailwarning.getText());
 	}	 
 
 
 
+public void clickForgotPasswordLink()
+
+	{
+	getWait().until(ExpectedConditions.elementToBeClickable(link_forgotpasswordlink));
+	getWait().until(ExpectedConditions.visibilityOf(link_forgotpasswordlink));
+	
+	link_forgotpasswordlink.click();
+	}	
+	
+
+public boolean isForgotPasswordResetWarningVisible()
+
+{
+getWait().until(ExpectedConditions.visibilityOf(txt_forgotpasswordresetinfo));
+return (txt_forgotpasswordresetinfo.isDisplayed());
+}
+
+
+public String txtForgotPasswordResetWarningMessage()
+
+{
+getWait().until(ExpectedConditions.visibilityOf(txt_forgotpasswordresetinfo));
+return (txt_forgotpasswordresetinfo.getText());
+}	
+
+}
+
 	    
-	}
+

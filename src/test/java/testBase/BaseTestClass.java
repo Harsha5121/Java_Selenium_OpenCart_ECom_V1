@@ -31,14 +31,15 @@ import org.testng.annotations.Parameters;
 import pageObjects.BasePage;
 import pageObjects.BasePage;
 import pageObjects.HomePage;
+import org.testng.asserts.SoftAssert;
 
 public class BaseTestClass  {
 	
 	public static WebDriver driver;
 	public Logger logger;
 	public Properties p;
-	
-	
+	public SoftAssert softAssert;
+
 	@BeforeClass(groups = {"Sanity","Regression","Master"})
 	@Parameters({"os", "browser", "url"})
 	public void setup(String os, String br, String url) throws IOException {
@@ -52,7 +53,8 @@ public class BaseTestClass  {
 
 	    p = new Properties();
 	    p.load(file);
-
+	    
+	   
 	    // Priority:
 
 
@@ -177,7 +179,7 @@ public class BaseTestClass  {
         
         TakesScreenshot takeScreenshot = (TakesScreenshot)driver;
         File sourcefile = takeScreenshot.getScreenshotAs(OutputType.FILE);
-        String targetFilePath = System.getProperty("user.dir")+"\\screenshots\\"+ tname +"_"+currentdatetimestamp;
+        String targetFilePath = System.getProperty("user.dir")+"\\screenshots\\"+ tname +"_"+currentdatetimestamp+".png";
         File Target = new File(targetFilePath);
         sourcefile.renameTo(Target);
         return targetFilePath;

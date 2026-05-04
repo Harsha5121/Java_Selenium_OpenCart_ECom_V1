@@ -33,19 +33,19 @@ public class TC_003_LoginTestDataDriven extends BaseTestClass {
 		
 		LoginPage lp = new LoginPage(driver);
 		
-		lp.EnterUserName(ddemail);
+		lp.enterUserName(ddemail);
 		logger.info("******** Entered Username  ********");
 		
-		lp.EnterPassword(ddpwd);
+		lp.enterPassword(ddpwd);
 		logger.info("******** Entered Password  ********");
-		lp.Click_Loginbutton();
+		lp.clickLoginButton();
 		logger.info("******** Clicked on Login Button  ********");
 		
 		
 		
 		MyAccountPage mca = new MyAccountPage(driver);
 		
-		boolean logincheck = mca.IsMyAccountVisisble();
+		boolean logincheck = mca.isMyAccountVisisble();
 		
 		
 	//	Assert.assertTrue(logincheck);
